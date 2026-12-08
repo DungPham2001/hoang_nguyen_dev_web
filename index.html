@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HOANGNGUYENDEV | Giải trí mỗi ngày</title>
+  <meta name="description" content="HOANGNGUYENDEV — trang giải trí của Lù Hoàng Nguyên.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="wrap header__bar">
+      <a class="brand" href="#top"><img src="favicon.svg" alt="" width="34" height="34"><span>HoangNguyen<b>Dev</b></span></a>
+      <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+      <nav class="nav" id="nav" aria-label="Chính">
+        <a href="#chuyen-muc">Chuyên mục</a>
+        <a href="#tro-choi">Trò chơi</a>
+        <a href="#ve-minh">Về mình</a>
+        <a href="#lien-he" class="btn btn--sm">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <p class="pill">Trang giải trí của Lù Hoàng Nguyên</p>
+      <h1>Mỗi ngày một<br>chút <span>vui</span>.</h1>
+      <p class="hero__sub">Phim, nhạc, trò chơi và những tiếng cười, gom lại một chỗ cho lúc bạn muốn nghỉ ngơi.</p>
+      <div class="actions"><a class="btn" href="#chuyen-muc">Khám phá</a><a class="btn btn--soft" href="#tro-choi">Chơi ngay</a></div>
+      <div class="gallery"><figure><img src="img/tai-nghe.jpg" alt="Tai nghe trên nền vàng"></figure><figure><img src="img/rap-phim.jpg" alt="Rạp phim đèn neon"></figure><figure><img src="img/le-hoi.jpg" alt="Đêm nhạc rực rỡ pháo giấy"></figure><figure><img src="img/may-choi-game.jpg" alt="Máy chơi game cổ"></figure><figure><img src="img/micro.jpg" alt="Micro sân khấu"></figure></div>
+    </section>
+
+    <section class="section wrap" id="chuyen-muc">
+      <div class="head reveal"><h2>Bạn đang muốn<br>làm gì?</h2><p>Bốn góc giải trí, mỗi góc một tâm trạng.</p></div>
+      <div class="panels reveal">
+        <button class="panel is-on" aria-pressed="true">
+          <img src="img/khan-gia.jpg" alt="" loading="lazy">
+          <span class="panel__tag">Phim ảnh</span>
+          <span class="panel__body"><strong>Đêm nay xem gì?</strong><span>Chọn một bộ phim hay, tắt bớt đèn và tận hưởng.</span></span>
+        </button>
+        <button class="panel" aria-pressed="false">
+          <img src="img/san-khau.jpg" alt="" loading="lazy">
+          <span class="panel__tag">Âm nhạc</span>
+          <span class="panel__body"><strong>Vặn to lên nào</strong><span>Từ giai điệu nhẹ nhàng đến không khí sân khấu sôi động.</span></span>
+        </button>
+        <button class="panel" aria-pressed="false">
+          <img src="img/phong-game.jpg" alt="" loading="lazy">
+          <span class="panel__tag">Trò chơi</span>
+          <span class="panel__body"><strong>Thêm một ván nữa</strong><span>Thử trí nhớ và đôi tai ngay trên trang này.</span></span>
+        </button>
+        <button class="panel" aria-pressed="false">
+          <img src="img/tieng-cuoi.jpg" alt="" loading="lazy">
+          <span class="panel__tag">Hài hước</span>
+          <span class="panel__body"><strong>Cười cái đã</strong><span>Chuyện vui và khoảnh khắc ngộ nghĩnh cho ngày bớt căng.</span></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section wrap" id="tro-choi">
+      <div class="game reveal">
+        <div class="game__info">
+          <h2>Gõ theo nhịp</h2>
+          <p>Các ô sẽ sáng và ngân lên. Hãy bấm lại đúng thứ tự. Mỗi vòng dài thêm một nốt.</p>
+          <p class="game__best"><b id="best">0</b><span>vòng — kỷ lục của bạn</span></p>
+          <button class="btn btn--light" id="play">Bắt đầu</button>
+        </div>
+        <div class="game__board">
+          <div class="pads">
+            <button aria-label="Ô 1"></button><button aria-label="Ô 2"></button><button aria-label="Ô 3"></button><button aria-label="Ô 4"></button><button aria-label="Ô 5"></button>
+          </div>
+          <p id="msg" aria-live="polite">Bấm “Bắt đầu” khi bạn sẵn sàng.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap about" id="ve-minh">
+      <figure class="reveal"><img src="img/ban-be.jpg" alt="Nhóm bạn khoác vai nhau ngắm cảnh" loading="lazy"></figure>
+      <div class="reveal">
+        <h2>Vui là chính.</h2>
+        <p class="lead">Mình là Lù Hoàng Nguyên. Mình làm trang này để ai ghé qua cũng có vài phút thảnh thơi, không cần đăng ký gì cả.</p>
+        <details><summary>Chơi trên điện thoại được không?</summary><p>Được, bạn chỉ cần trình duyệt.</p></details>
+        <details><summary>Không nghe thấy tiếng thì sao?</summary><p>Kiểm tra âm lượng và chế độ im lặng. Các ô vẫn sáng lên để bạn chơi bằng mắt.</p></details>
+        <details><summary>Kỷ lục được lưu ở đâu?</summary><p>Chỉ lưu trong trình duyệt trên thiết bị của bạn.</p></details>
+      </div>
+    </section>
+
+    <section class="section wrap" id="lien-he">
+      <div class="contact reveal">
+        <div>
+          <h2>Có ý hay?<br>Kể mình nghe.</h2>
+          <dl>
+            <dt>Họ tên</dt><dd>LÙ HOÀNG NGUYÊN</dd>
+            <dt>Email</dt><dd><a href="mailto:nhuquynhvang72@gmail.com">nhuquynhvang72@gmail.com</a> <button id="copy" data-mail="nhuquynhvang72@gmail.com">Sao chép</button></dd>
+            <dt>Địa chỉ</dt><dd>Khu Phố 11, Thị trấn Mường Tè, Mường Tè - 390000, Việt Nam (VN)</dd>
+          </dl>
+        </div>
+        <form id="form" data-mail="nhuquynhvang72@gmail.com">
+          <label>Tên của bạn<input name="name" required autocomplete="name"></label>
+          <label>Tiêu đề<input name="subject" required></label>
+          <label>Lời nhắn<textarea name="message" rows="4" required></textarea></label>
+          <button class="btn" type="submit">Soạn email</button>
+          <small>Nút này mở ứng dụng email trên máy bạn.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <div class="footer__top">
+      <a class="brand" href="#top"><img src="favicon.svg" alt="" width="34" height="34"><span>HoangNguyen<b>Dev</b></span></a>
+      <p><a href="privacy.html">Chính sách bảo mật</a><a href="terms.html">Điều khoản sử dụng</a></p>
+    </div>
+    <p>LÙ HOÀNG NGUYÊN · Khu Phố 11, Thị trấn Mường Tè, Mường Tè - 390000, Việt Nam (VN) · <a href="mailto:nhuquynhvang72@gmail.com">nhuquynhvang72@gmail.com</a></p>
+    <p>© <span id="year">2026</span> HOANGNGUYENDEV</p>
+  </footer>
+</body>
+</html>
